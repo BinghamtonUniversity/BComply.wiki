@@ -1,8 +1,34 @@
+## Overview
+
 A module is a collection of training materials delivered in some encapsulated format.  The most common type of module is "Articulate => Tincan", but other formats are supported as well (and will be supported in the future.  Modules are generally standalone, though capability for grouping multiple modules into a course may exist in the future.
 
 Modules may be versioned (see versions below) to allow for updates and historical archives of previous modules, without impacting current or future version of that module.  For example, with regard to annual compliance training, it would be common to see a singular module with versions for 2018, 2019, 2020, etc. This is an alternative to having multiple copies of the same module. Note that there can only be ONE current version of any given module at any point in time, and that users may only ever be assigned to the current version.
 
 Additionally, it is possible for modules to be made private or public, such that end users may browse and enroll in a particular module without being specifically assigned by an administrator.  This option can be turned on or off on a per module basis. 
+
+
+## Table of Contents
+- [Create New Module](#create-new-module)
+    + [Public?](#public-)
+    + [Allow After Due ?](#allow-after-due--)
+    + [Name](#name)
+    + [Description Name](#description-name)
+    + [Owner](#owner)
+    + [Reminders before due date](#reminders-before-due-date)
+    + [Reminders After the Due Date(Visible if 'Allow After Due' is true) -](#reminders-after-the-due-date-visible-if--allow-after-due--is-true---)
+    + [Email Templates](#email-templates)
+      - [Assignment Notification Template](#assignment-notification-template)
+      - [Assignment Reminder Template](#assignment-reminder-template)
+      - [Assignment Past Due Reminder Template](#assignment-past-due-reminder-template)
+      - [Assignment Completion Template](#assignment-completion-template)
+- [Update Module](#update-module)
+- [Manage Versions](#manage-versions)
+  * [Creating New Version](#creating-new-version)
+  * [Modify Module Version](#modify-module-version)
+  * [Upload Module](#upload-module)
+  * [Make Current](#make-current)
+- [Manage Assignments](#manage-assignments)
+- [Delete Modules](#delete-modules)
 
 ### Create New Module 
 
