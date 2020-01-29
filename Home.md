@@ -1,16 +1,19 @@
-# BComply: Compliance Training Application Documentation
+# BComply
 
-Documented and Developed By:
+BComply is an Open Source Compliance Training application which allows administrators to upload, assign, and track the completion of custom-built training modules.  This application supports the Articulate "Tincan" module format, and provides a rich administrative interface for automatically assigning training modules based on user attributes. It additionally provides interfaces for user attribute synchronization via batch or real-time processes.  BComply supports CAS Single-Sign-On
 
-* ITS Innovation Team
+## Dependencies
+ - MySQL 5.7.8+ or MariaDB 10.2+
+ - PHP 7.2+
+ - Composer
+
+## Developers
+BComply is Developed and Documented By Binghamton University's ITS Innovation Team
 * Tim Cortesi
 * Adam Smallcomb
 * Ali Tanriverdi
 
-Table Of Contents
-=================
-
-- [BComply - Compliance Training Application Documentation](#bcomply---compliance-training-application-documentation)
+## Documentation
 - [Admin Panel](#admin-panel)
   * [Users](#users)
     + [Search Existing Users](#search-existing-users)
@@ -163,15 +166,14 @@ This section is used for the email templates sent when a user is assigned to an 
 
 Default email:
 
+```
 Hello Ali Tanriverdi
-
 You are assigned to Test Module
-
 Due date: 02/22/2020
-
 Access to Assignment: Test Module
+```
 
-Following code can produce the email above:
+The Following code can produce the email above:
 
 ```html
 <h3> Hello {{user.first_name}} {{user.last_name}}</h3>
@@ -195,44 +197,6 @@ Usage of Variables:
 {{link}} -> Link to Assignment
 ```
 
-If you'd like to create custom email, please examine the code above and use the explanation variables in the email as you'd like to place.
-
-Explanation:
-
-User:
-
-```
-user.first_name: User's first name
-user.last_name: User's last name
-```
-
-Example Usage:
-
-```
-{{user.first_name}} -> returns user's first name
-```
-
-Module:
-
-```
-module.name: Module Name
-module.due_date: Assignment Due Date
-```
-
-Example usage:
-
-```
-{{module.name}} ->returns module name
-```
-
-Link: Assignment Link
-
-Example usage:
-
-```
-{{link}} ->returns assignment link
-```
-
 ###### Assignment Reminder Template
 
 This section is used for the email templates sent for the assignment reminders. The template you put in this section will be sent to the users to remind them that they have (selected) number of days to complete the assignment. If this part is left blank, then the default email will be sent.
@@ -246,7 +210,7 @@ Due date 01/23/20 
 Assignment Link: Test Module
 ```
 
-Following code can produce the email above:
+The Following code can produce the email above:
 
 ```html
 <div class='container'>
@@ -272,44 +236,6 @@ Usage of Variables:
 {{link}}-> Link to the assignment
 ```
 
-If you'd like to create custom email, please examine the code above and use the explanation variables in the email as you'd like to place.
-
-Explanation:
-
-User:
-
-```
-user.first_name: User's first name
-user.last_name: User's last name
-```
-
-Example Usage:
-
-```
-{{user.first_name}} -> returns user's first name
-```
-
-Module:
-
-```
-module.name: Module Name
-module.due_date: Assignment Due Date
-```
-
-Example usage:
-
-```
-{{module.name}} ->returns module name
-```
-
-Link: 
-
-Assignment Link
-
-```
-Example usage: {{link}} ->returns assignment link
-```
-
 ###### Assignment Past Due Reminder Template
 
 This section is used for the email templates sent for the missed assignments. The template you put in this section will be sent to the users to remind them that they missed to complete the assignment before the due date. If this part is left blank, then the default email will be sent.
@@ -320,11 +246,10 @@ Default email:
 Hello Ali Tanriverdi
 You have missed the due date for assignment Test Module !! 
 Due date 01/20/20 
+Assignment Link: Test Module
 ```
 
-Assignment Link: Test Module
-
-Following code can produce the email above:
+The Following code can produce the email above:
 
 ```html
 <div class='container'>
@@ -342,45 +267,13 @@ Assignment Link: 
 
 Usage of Variables:
 
+```
 {{user.first_name}}-> First name of the user
-
 {{user.last_name}} -> Last name of the user
-
 {{module.name}} -> Name of the current module
-
 {{module.due_date}} -> Due date selected for the assignment
-
 {{link}}-> Link to the assignment
-
-If you'd like to create custom email, please examine the code above and use the explanation variables in the email as you'd like to place.
-
-Explanation:
-
-User:
-
-user.first_name: User's first name
-
-user.last_name: User's last name
-
-Example Usage:
-
-{{user.first_name}} -> returns user's first name
-
-Module:
-
-module.name: Module Name
-
-module.due_date: Assignment Due Date
-
-Example usage:
-
-{{module.name}} ->returns module name
-
-Link: 
-
-Assignment Link
-
-Example usage: {{link}} ->returns assignment link
+```
 
 ###### Assignment Completion Template
 
@@ -388,69 +281,32 @@ This section is used for the email templates sent when a user completes their as
 
 Default email:
 
+```
 Hello Ali Tanriverdi
-
 You completed the Test Module course
-
 Certificate Link: Certificate
+```
 
-Following code can produce the email above:
+The Following code can produce the email above:
 
+```html
 <h3> Hello {{user.first_name}} {{user.last_name}}</h3>
-
 <br>
-
 <p style='font-size:16px;'>You completed the {{module.name}} course</p>
-
 <br>
-
 <p style='font-size:16px;'>Certificate Link: 
-
 <a href='{{link}}'>Certificate</a>
-
 </p>
+```
 
 Usage of Variables:
 
+```
 {{user.first_name}}-> First name of the user
-
 {{user.last_name}} -> Last name of the user
-
 {{module.name}} -> Name of the current module
-
 {{link}} -> Link to the certificate of completion
-
-If you'd like to create custom email, please examine the code above and use the explanation variables in the email as you'd like to place.
-
-Explanation:
-
-User:
-
-user.first_name: User's first name
-
-user.last_name: User's last name
-
-Example Usage:
-
-{{user.first_name}} -> returns user's first name
-
-Module:
-
-module.name: Module Name
-
-module.due_date: Assignment Due Date
-
-Example usage:
-
-{{module.name}} ->returns module name
-
-Link:
-
-Certificate Link
-
-Example usage:
-
-{{link}} ->returns completion certification link
+```
 
 ### Update Module
 
