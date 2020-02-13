@@ -6,6 +6,8 @@ This section is used for reporting purposes. You can build or manage various rep
 
 Editing description of a report will help the user of that report to understand the role/ job or capabilities of that report. Adding more details in the description of the report will help the user this report. You can also update the name or the owner of this report if you have required administrator privileges.
 
+<img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Reports/Reports%20Edit.png">
+
 ### Configure Query
 
 By configuring the query for your reports, you are making your SQL Query to run in a way you want to list the users or groups. You can add more filtering as you need by simply selecting a column name with a proper 'and'/'or' statement.
@@ -29,6 +31,12 @@ For example: If you select '=' in the list and enter 'John' the value field, you
 To sum up, using all of the information we mentioned above, the query result will provide you 
 
 User_id of all records from users table that is 'John' in first name column
+
+<img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Reports/Reports%20Configure.png">
+
+Report Run Result Example:
+
+<img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Reports/Report%20Results.png">
 
 Bulk Assignments
 ----------------
@@ -66,3 +74,9 @@ Assign Later: Use this option if you want assign later with this bulk assignment
 GLOBAL AND/ OR: To set a global query condition
 
 AND / OR: To set conditions for bulk assignment
+
+<img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Bulk%20Assignments/Bulk%20Assignment%20Query%20Builder.png">
+
+Bulk Assignment Test Run Example:
+
+<img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Bulk%20Assignments/Bulk%20Assignment%20Test%20Run.png">
