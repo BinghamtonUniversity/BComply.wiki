@@ -15,3 +15,4 @@ Manage the group member(s) manually. You can either add to groups or delete memb
 ### Delete Groups 
 
 To completely delete the selected group(s). If the group intended to be deleted have members at that moment, you will encounter an error. You can only delete groups those have no registered members.
+<img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Groups.png">
