@@ -30,6 +30,7 @@ Additionally, it is possible for modules to be made private or public, such that
 - [Manage Assignments](#manage-assignments)
 - [Delete Modules](#delete-modules)
 
+<img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Modules/Module%20Edit.png">
 ### Create New Module 
 
 ##### Public?
@@ -79,6 +80,8 @@ Numbers in the list stand for the days after the due date. E.g: If due date is 3
 **Please note that during the remaining day calculation, the time(hours, minutes, seconds) also is included. Such as, if you select 30 days from now but 1 hour earlier than your current time, it is going to be calculated as 29 days instead of 30 days. Every 24 hours is treated as 1 day.
 
 ##### Email Templates
+
+<img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Modules/Module%20Email%20Templates.png">
 
 ###### Assignment Notification Template
 
@@ -228,11 +231,19 @@ Usage of Variables:
 {{link}} -> Link to the certificate of completion
 ```
 
+Default Completion Certificate:
+
+<img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Default%20Completion%20Certificate.png">
+
+
+
 ### Update Module
 
 Please use this section to update the capabilities of your module. It includes the same fields as Create New Module. Please See Create Module for reference. Only users with required permissions can edit/ update modules. This section requires Manage Modules Priviledge or requires the ownership to the module.
 
 ### Manage Versions 
+
+<img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Modules/Module%20Versions.png">
 
 Versioning enables users to use the same module name by letting them uploading a different training materials, which is intended to be an improved version of the previous training material, such as Compliance Training 2018,2019, etc. without affecting the archived data or the future materials. A module can only be  assigned to a user if it has a set current version, and only the current version can be assigned to a user, users or a group of people.
 
