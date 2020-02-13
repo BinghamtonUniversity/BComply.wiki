@@ -13,3 +13,5 @@ To search and update the information of an existing user or delete a user within
 ### Create New User
 
 In order to create a user manually within the BComply Application.
+
+<img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Users%20Page.png">
