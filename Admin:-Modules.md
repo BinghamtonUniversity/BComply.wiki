@@ -16,11 +16,12 @@ Additionally, it is possible for modules to be made private or public, such that
     + [Owner](#owner)
     + [Reminders before due date](#reminders-before-due-date)
     + [Reminders After the Due Date(Visible if 'Allow After Due' is true) -](#reminders-after-the-due-date-visible-if--allow-after-due--is-true---)
-    + [Email Templates](#email-templates)
+    + [Templates](#email-templates)
       - [Assignment Notification Template](#assignment-notification-template)
       - [Assignment Reminder Template](#assignment-reminder-template)
       - [Assignment Past Due Reminder Template](#assignment-past-due-reminder-template)
       - [Assignment Completion Template](#assignment-completion-template)
+      - [Completion Certificate Template](#completion-certificate)
 - [Update Module](#update-module)
 - [Manage Versions](#manage-versions)
   * [Creating New Version](#creating-new-version)
@@ -230,10 +231,28 @@ Usage of Variables:
 {{module.name}} -> Name of the current module
 {{link}} -> Link to the certificate of completion
 ```
+###### Completion Certificate
 
 Default Completion Certificate:
 
 <img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Default%20Completion%20Certificate.png">
+
+The Following code can produce the certificate above:
+```
+<h3>{{user.first_name}} {{user.last_name}}</h3> has completed<br>
+<b>{{module.name}}</b> module <b>{{module.version_name}}</b><br>
+at<br>
+<b>{{assignment.date_completed}}</b><br>
+```
+Usage of Variables for Certificate:
+
+```
+{{user.first_name}}-> First name of the user
+{{user.last_name}} -> Last name of the user
+{{module.name}} -> Name of the current module
+{{module.version_name}} -> Name of version of the current module
+{{assignment.date_completed}} -> Completion date of the assignment
+```
 
 
 
