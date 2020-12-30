@@ -32,6 +32,7 @@ Additionally, it is possible for modules to be made private or public, such that
 - [Delete Modules](#delete-modules)
 
 <img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Modules/Module%20Edit.png">
+
 ### Create New Module 
 
 ##### Public?
