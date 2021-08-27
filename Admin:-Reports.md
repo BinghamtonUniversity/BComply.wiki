@@ -4,9 +4,10 @@ This section is used for reporting purposes. You can build or manage various rep
 
 ### Edit Description
 
-Editing description of a report will help the user of that report to understand the role/ job or capabilities of that report. Adding more details in the description of the report will help the user this report. You can also update the name or the owner of this report if you have required administrator privileges.
+Editing description of a report will help the user of that report to understand the role/ job or capabilities of that report. Adding more details in the description of the report will help the user this report. You can also update the name or the owner of this report if you have required administrator privileges. Additionally, you can assign users to the report to provide them "Execute Report" privilege by searching their names in **User** field and selecting the user in the list, which will let them to run report that they are assigned to. Once a user is assigned to report, the user can only access to their assigned reports. You can assign up to 50 people to a report by using **+** button located below the **User** field
 
-<img src="https://github.com/BinghamtonUniversity/BComply/blob/aliTest/docs/Reports/Reports%20Edit.png">
+<img src="https://github.com/BinghamtonUniversity/BComply/blob/master/docs/Reports/Reports%20Edit.png">
+
 
 ### Configure Query
 
