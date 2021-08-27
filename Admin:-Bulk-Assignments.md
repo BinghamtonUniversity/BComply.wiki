@@ -1,7 +1,4 @@
-Bulk Assignments
-----------------
-
-Bulk assignment is an assignment that is used for mass assignments. For example, you can create a bulk assignment rule to assign a training to all of the members of a group. By doing this, you won't have to assign those users one by one but instead it lets you to make mass assignment. In order to make a bulk assignment, firstly, you need to have sufficient administrator privilege for assignment and create rules for your assignments. For example, you can assign a training module to a group and you can also set a rule if a new member is added to a group they will also be assigned to that assignment or you either choose to assign later to users at a certain time that you specified.
+Bulk Assignment is used for mass assignments. For example, you can create a bulk assignment rule to assign a training to all of the members of a group. By doing this, you won't have to assign those users one by one, but instead, it lets you to make mass assignment. In order to make a bulk assignment, firstly, you need to have a sufficient administrator privilege for assignment and create rules for your assignments. For example, you can assign a training module to a group and you can also set a rule if a new member is added to a group they will also be assigned to that assignment or you either choose to assign later to users at a certain time that you specified.
 
 In order to activate the auto assign a newly added member to a group assignment you need to check 'Auto Assign' in your bulk assignment 'Configure' section. By clicking Test Run you can see the result of your job without actually running it, so when you set an auto assignment rule you'll be able to see the result of it before it runs. 
 
